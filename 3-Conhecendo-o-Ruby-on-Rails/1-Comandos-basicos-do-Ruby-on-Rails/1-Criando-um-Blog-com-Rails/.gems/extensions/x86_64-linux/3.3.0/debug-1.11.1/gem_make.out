@@ -1,0 +1,19 @@
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/debug-1.11.1/ext/debug
+/nix/store/mc1aqbx184sl1jjhjcm7si07gkr3vaxf-ruby-3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-zkmnlo sitelibdir\=./.gem.20260519-28499-zkmnlo clean
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-zkmnlo sitelibdir\=./.gem.20260519-28499-zkmnlo
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-zkmnlo sitelibdir\=./.gem.20260519-28499-zkmnlo install
+install -c -p -m 755 debug.so ./.gem.20260519-28499-zkmnlo/debug
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-zkmnlo sitelibdir\=./.gem.20260519-28499-zkmnlo clean

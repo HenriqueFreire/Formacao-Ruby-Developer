@@ -1,0 +1,25 @@
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/puma-8.0.1/ext/puma_http11
+/nix/store/mc1aqbx184sl1jjhjcm7si07gkr3vaxf-ruby-3.3.10/bin/ruby extconf.rb
+checking for pkg-config for openssl... not found
+checking for BIO_read() in -llibcrypto... no
+checking for BIO_read() in -lcrypto... no
+checking for BIO_read() in -llibeay32... no
+** Puma will be compiled without SSL support
+creating Makefile
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/puma-8.0.1/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-vm0six sitelibdir\=./.gem.20260519-28499-vm0six clean
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/puma-8.0.1/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-vm0six sitelibdir\=./.gem.20260519-28499-vm0six
+compiling http11_parser.c
+compiling mini_ssl.c
+compiling puma_http11.c
+linking shared-object puma/puma_http11.so
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/puma-8.0.1/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-vm0six sitelibdir\=./.gem.20260519-28499-vm0six install
+install -c -p -m 755 puma_http11.so ./.gem.20260519-28499-vm0six/puma
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/puma-8.0.1/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-vm0six sitelibdir\=./.gem.20260519-28499-vm0six clean

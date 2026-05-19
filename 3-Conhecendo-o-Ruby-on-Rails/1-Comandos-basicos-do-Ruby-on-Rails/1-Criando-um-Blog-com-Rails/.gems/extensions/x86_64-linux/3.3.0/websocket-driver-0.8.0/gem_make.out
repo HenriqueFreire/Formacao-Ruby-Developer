@@ -1,0 +1,18 @@
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/websocket-driver-0.8.0/ext/websocket-driver
+/nix/store/mc1aqbx184sl1jjhjcm7si07gkr3vaxf-ruby-3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20260519-28120-rbqefw sitelibdir\=./.gem.20260519-28120-rbqefw clean
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20260519-28120-rbqefw sitelibdir\=./.gem.20260519-28120-rbqefw
+compiling websocket_mask.c
+linking shared-object websocket_mask.so
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20260519-28120-rbqefw sitelibdir\=./.gem.20260519-28120-rbqefw install
+install -c -p -m 755 websocket_mask.so ./.gem.20260519-28120-rbqefw
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20260519-28120-rbqefw sitelibdir\=./.gem.20260519-28120-rbqefw clean

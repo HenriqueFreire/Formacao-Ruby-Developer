@@ -1,0 +1,19 @@
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/stringio-3.2.0/ext/stringio
+/nix/store/mc1aqbx184sl1jjhjcm7si07gkr3vaxf-ruby-3.3.10/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-yh6urg sitelibdir\=./.gem.20260519-28499-yh6urg clean
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-yh6urg sitelibdir\=./.gem.20260519-28499-yh6urg
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-yh6urg sitelibdir\=./.gem.20260519-28499-yh6urg install
+install -c -p -m 755 stringio.so ./.gem.20260519-28499-yh6urg
+
+current directory: /home/henrique/Modelos/Dio/Formações/Ruby/Formacao-Ruby-Developer/3-Conhecendo-o-Ruby-on-Rails/1-Comandos-basicos-do-Ruby-on-Rails/1-Criando-um-Blog-com-Rails/.gems/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260519-28499-yh6urg sitelibdir\=./.gem.20260519-28499-yh6urg clean
